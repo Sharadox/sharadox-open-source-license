@@ -1,0 +1,10 @@
+# sharadox-open-source-license
+
+> The Sharadox Open Source License (Licença Sharadox de Código Aberto): the default license of Sharadox repositories. Portuguese is the original and binding text; English is a translation for convenience.
+
+This file describes the repository itself, for language models and agents.
+
+- Repository: https://github.com/Sharadox/sharadox-open-source-license (Sharadox organization; main branch `index`, work on `<feature>.development` → `development` → `index`)
+- Agents: AGENTS.md (purpose, layout, commands, rules, how its specialist agent works); the workspace guide is https://github.com/Sharadox/sharadox-tool/blob/index/AGENTS.md
+- Commands: pnpm install, pnpm verify
+- License: Sharadox Open Source License (Licença Sharadox de Código Aberto) 0.2.0; LICENSE.md links the binding Portuguese text (source/license/portuguese.md) and the English translation (source/license/english.md)
