@@ -26,7 +26,7 @@ The Sharadox Open Source License (Licença Sharadox de Código Aberto): the defa
 - **Lint:** `pnpm format:check` (`pnpm format` fixes it).
 - **Every quick check at once:** `pnpm verify` (Turborepo, cached). The tool's `ship` runs it before anything is pushed.
 
-The workspace's `sharadox` program (`node ../../tool/source/command/entry/index.ts <command>` from here) runs the branch flow: `fetch`, `ship`, `checks`, `merge`, `bump`.
+The workspace's `sharadox` program (`node ../sharadox-tool/source/command/entry/index.ts <command>` from here) runs the branch flow: `fetch`, `ship`, `checks`, `merge`, `bump`.
 
 ## Rules
 
