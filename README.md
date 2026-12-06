@@ -1,6 +1,6 @@
-# Licença Sharadox de Código Aberto · Sharadox Open Source License
+# Licença de Código Aberto Sharadox · Sharadox Open Source License
 
-Versão 0.2.0 · Version 0.2.0
+Versão 0.3.0 · Version 0.3.0
 
 A licença de código aberto da Sharadox, escrita ao abrigo da lei portuguesa. Permite utilizar, copiar, modificar e distribuir a obra, para qualquer fim, mantendo o aviso de direitos de autor. É a licença por omissão dos repositórios da Sharadox (bibliotecas genéricas e modelos).
 
@@ -27,7 +27,7 @@ O aviso, no `LICENSE.md` · The notice, in `LICENSE.md`:
 
 ```
 Direitos de autor © <ano> <titular>.
-Licenciado ao abrigo da Licença Sharadox de Código Aberto, versão 0.2.0.
+Licenciado ao abrigo da Licença de Código Aberto Sharadox, versão 0.3.0.
 https://github.com/Sharadox/sharadox-open-source-license
 ```
 
